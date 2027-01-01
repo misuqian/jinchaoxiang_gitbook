@@ -2,6 +2,7 @@
 
 * [关于今潮向](README.md)
 * [新闻摘要](MORNING_NEWS.md)
+    * [新闻摘要2027/1/2](./morning_news/morning_news_2027-01-02.md)
     * [新闻摘要2027/1/1](./morning_news/morning_news_2027-01-01.md)
     * [新闻摘要2026/12/31](./morning_news/morning_news_2026-12-31.md)
     * [新闻摘要2026/12/30](./morning_news/morning_news_2026-12-30.md)
@@ -294,6 +295,7 @@
     * [新闻摘要2026/3/12](./morning_news/morning_news_2026-03-12.md)
     * [新闻摘要2026/3/11](./morning_news/morning_news_2026-03-11.md)
 * [昨日热榜](HOTLIST.md)
+    * [昨日热榜2027/1/2](./hotlist/hotlist_2027-01-02.md)
     * [昨日热榜2027/1/1](./hotlist/hotlist_2027-01-01.md)
     * [昨日热榜2026/12/31](./hotlist/hotlist_2026-12-31.md)
     * [昨日热榜2026/12/30](./hotlist/hotlist_2026-12-30.md)
